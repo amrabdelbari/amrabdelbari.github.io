@@ -17,7 +17,10 @@ SITE = "https://amrabdelbari.github.io"
 
 LINKS = {
     "scholar":  "https://scholar.google.com/citations?user=TgjgGgoAAAAJ&amp;hl={hl}",
-    "linkedin": "https://www.linkedin.com/in/amr-abdelbari-935a6542/",
+    "linkedin": "https://www.linkedin.com/in/amr-abdelbari/",
+    "x":        "https://x.com/Amr_Abdelbari",
+    "youtube":  "https://www.youtube.com/@amr_abdelbari",
+    "instagram": "https://www.instagram.com/amr_abdelbari/",
     "neu":      "https://aif.neu.edu.tr/staff/amr-abdelbari/",
     "orcid":    "https://orcid.org/0000-0002-5861-7762",
     "github":   "https://github.com/amro2021",
@@ -125,7 +128,7 @@ def experience_html(code, L):
 
 def profiles(L, hl):
     items = [("scholar", "Google Scholar"), ("linkedin", "LinkedIn"), ("orcid", "ORCID"),
-             ("neu", L["neu_page"]), ("github", "GitHub")]
+             ("neu", L["neu_page"]), ("github", "GitHub"), ("youtube", "YouTube"), ("x", "X"), ("instagram", "Instagram")]
     return "".join(f'<a class="btn" href="{LINKS[k].format(hl=hl)}" {EXT}>{icon(k)}{label}</a>' for k, label in items)
 
 
@@ -157,7 +160,8 @@ def render(code, L):
     hl = code
     contact_icons = "".join(
         f'<a class="ico" href="{u}" {EXT} title="{t}">{icon(k)}<span class="sr">{t}</span></a>'
-        for k, t, u in [("linkedin", "LinkedIn", LINKS["linkedin"]), ("scholar", "Google Scholar", LINKS["scholar"].format(hl=hl)),
+        for k, t, u in [("linkedin", "LinkedIn", LINKS["linkedin"]), ("x", "X", LINKS["x"]), ("youtube", "YouTube", LINKS["youtube"]),
+                        ("instagram", "Instagram", LINKS["instagram"]), ("scholar", "Google Scholar", LINKS["scholar"].format(hl=hl)),
                         ("github", "GitHub", LINKS["github"]), ("orcid", "ORCID", LINKS["orcid"]), ("neu", L["neu_page"], LINKS["neu"])])
     band = "".join(f'<div><b data-count>{n}</b><span>{t}</span></div>' for n, t in L["band"])
 
@@ -305,6 +309,9 @@ guests                          ──/watch▶  3D live view (10 s delay)</div>
       <a class="btn" href="{LINKS['scholar'].format(hl=hl)}" {EXT}>Google Scholar</a>
       <a class="btn" href="{LINKS['linkedin']}" {EXT}>LinkedIn</a>
       <a class="btn" href="{LINKS['github']}" {EXT}>GitHub</a>
+      <a class="btn" href="{LINKS['youtube']}" {EXT}>YouTube</a>
+      <a class="btn" href="{LINKS['x']}" {EXT}>X</a>
+      <a class="btn" href="{LINKS['instagram']}" {EXT}>Instagram</a>
     </div>
   </div>
 </footer>
