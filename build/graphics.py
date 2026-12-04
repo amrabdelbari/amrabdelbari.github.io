@@ -7,6 +7,9 @@ ICONS = {
     "scholar": '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v5"/>',
     "github": '<path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/>',
     "orcid": '<circle cx="12" cy="12" r="9"/><path d="M9 8v.01M9 11v6M12.5 8v9h1.2a4.5 4.5 0 0 0 0-9z"/>',
+    "x": '<path d="M4 4h4.5L20 20h-4.5z"/><path d="M20 4l-6.6 7.5M4 20l6.6-7.5"/>',
+    "youtube": '<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5z"/>',
+    "instagram": '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/>',
     "neu": '<path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/>',
 }
 
